@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This Privacy Policy applies to **La Taquería VR** (the "Application"), developed by **Hyper Mega Dev** (the "Developer") for Meta Quest virtual reality devices.
+This Privacy Policy applies to **La Taquería VR** (the "Application"), developed by Jose Carlos Rojas Villarreal (the "Developer") operating under the name Hyper Mega Dev.
 
 The Application is provided as a game experience and is intended for use "AS IS".
 
@@ -19,9 +19,13 @@ This information may include:
 
 The Application uses this information exclusively to provide the corresponding Meta platform features.
 
-The Meta User ID is held temporarily in application memory during execution. The Developer does not independently maintain a user account database or store Meta User IDs in the Application's local gameplay statistics files.
+The Meta User ID is held in application memory during execution to support authentication-related platform operations. In the version currently submitted for review, the authenticated user's Meta User ID and Display Name are also written to application debugging logs during the authentication process.
 
-Display names and leaderboard information are processed in memory for leaderboard identification and presentation. The Developer does not maintain an independent database of Meta user profiles.
+Display names and leaderboard information, including player rankings and scores, are processed in memory for leaderboard identification and presentation. Display names and associated leaderboard information may also appear in application debugging logs for diagnostic purposes.
+
+These debugging logs are not used to maintain an independent user account or profile database, or for advertising, behavioral tracking, or marketing.
+
+The Developer does not independently maintain a user account database or store Meta User IDs in the Application's local gameplay statistics files.
 
 The Application does not request or retrieve profile pictures through the functionality implemented by the Developer.
 
@@ -168,5 +172,5 @@ Any changes will be reflected on this page.
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or the Application, please contact:
 
-**Hyper Mega Dev**  
+Jose Carlos Rojas Villarreal, operating as Hyper Mega Dev.  
 Email: j.carlosrojas@outlook.com
